@@ -1,1 +1,4 @@
-./venv
+.venv/
+hh_save_session.egg-info/
+__pycache__/
+cookies.json
