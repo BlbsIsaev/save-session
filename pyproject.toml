@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hh-save-session"
+version = "1.0.0"
+description = "Standalone CLI-утилита для сохранения сессии hh.ru в файл куков"
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.44",
+]
+
+[project.scripts]
+save-session = "save_session:main"
+
+[tool.setuptools]
+py-modules = ["save_session"]
